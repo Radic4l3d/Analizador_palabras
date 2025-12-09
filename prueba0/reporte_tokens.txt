@@ -1,30 +1,10 @@
 --- REPORTE DE PALABRAS RESERVADAS ENCONTRADAS ---
 PALABRA         | LINEA    | COLUMNA 
 ---------------------------------------------
-void            | 3        | 0       
-int             | 3        | 16      
-int             | 3        | 25      
-int             | 4        | 4       
-extern          | 5        | 13      
-for             | 6        | 4       
-int             | 7        | 17      
-for             | 8        | 8       
-if              | 10       | 12      
-void            | 20       | 0       
-int             | 20       | 21      
-int             | 20       | 30      
-int             | 21       | 4       
-for             | 22       | 4       
-int             | 23       | 10      
-int             | 24       | 6       
-int             | 27       | 0       
-int             | 28       | 4       
-int             | 29       | 4       
-sizeof          | 29       | 12      
-sizeof          | 29       | 24      
-int             | 30       | 6       
-int             | 35       | 6       
-do              | 35       | 26      
-return          | 37       | 4       
+int             | 1        | 0       
+if              | 1        | 13      
+return          | 1        | 22      
+else            | 1        | 32      
+while           | 1        | 39      
 
-Total de palabras encontradas: 25
+Total de palabras encontradas: 5
