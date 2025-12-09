@@ -1,0 +1,10 @@
+--- REPORTE DE PALABRAS RESERVADAS ENCONTRADAS ---
+PALABRA         | LINEA    | COLUMNA 
+---------------------------------------------
+int             | 1        | 0       
+if              | 1        | 13      
+return          | 1        | 22      
+else            | 1        | 32      
+while           | 1        | 39      
+
+Total de palabras encontradas: 5
